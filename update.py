@@ -1490,22 +1490,32 @@ def build_sd(entries, pool):
                 _, height, bandwidth, source = result
                 print(f'  SD OK: {name} -> {height}p / {bandwidth / 1000:.0f} kbit/s [{source}]')
             else:
-                print(f'  SD SKIP: {name} -> no verified compatible HLS variant')
-    output = ['#EXTM3U x-tvg-url="https://epgshare01.online"', '# GER TV - Low bandwidth (max. 600p)']
+                print(f'  SD FALLBACK: {name} -> Originalstream (Aufloesung nicht begrenzt)')
+    output = ['#EXTM3U x-tvg-url="https://epgshare01.online"', '# GER TV - Low bandwidth (prefer max. 600p; original stream fallback)']
     category = None
     count = 0
-    for i in range(len(entries)):
-        if not results.get(i):
-            continue
-        entry, height, bandwidth, source = results[i]
+    fallback_count = 0
+    for i, original in enumerate(entries):
+        result = results.get(i)
+        if result:
+            entry, height, bandwidth, source = result
+            note = f'# SD: {height}p / {bandwidth / 1000:.0f} kbit/s'
+            count += 1
+        else:
+            entry = original
+            note = '# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)'
+            fallback_count += 1
         if entry.get('category', '') != category:
             category = entry.get('category', '')
             output.append(f'\n# ===== {category} =====\n')
-        output.extend([f'# SD: {height}p / {bandwidth / 1000:.0f} kbit/s', clean_info(entry, category), entry['url']])
-        count += 1
-    print(f'SD: {count} / {len(entries)} channels')
-    if not count:
-        print('SD: no verified streams; existing SD file left untouched')
+        # Use the same native URL handling as the iPhone playlist.
+        url = entry['url']
+        if url.lower().startswith(('udp://', 'rtp://')) and not url.lower().startswith(('udp://@', 'rtp://@')):
+            url = url[:6].lower() + '@' + url[6:]
+        output.extend([note, clean_info(entry, category), url])
+    print(f'SD: {count} optimiert, {fallback_count} Originalstreams, {len(entries)} Sender gesamt')
+    if not entries:
+        print('SD: no channels; existing SD file left untouched')
         return False
     with open(TEMP_OUTPUT_SD, 'w', encoding='utf-8') as file:
         file.write('\n'.join(output) + '\n')
