@@ -1372,6 +1372,152 @@ def stage_ios_in_github_actions():
 # HAUPTPROGRAMM
 # ============================================================
 
+# ============================================================
+# SD: separate selection from all original source candidates
+# ============================================================
+SD_MAX_HEIGHT = 600
+SD_WORKERS = 16
+OUTPUT_SD = os.path.join(SCRIPT_DIR, 'deutschSD.m3u')
+TEMP_OUTPUT_SD = OUTPUT_SD + '.tmp'
+BACKUP_OUTPUT_SD = OUTPUT_SD + '.bak'
+
+
+def sd_attributes(line):
+    return {k: v.strip('"') for k, v in re.findall(
+        r'([A-Z0-9-]+)=("[^"]*"|[^,]+)', line.split(':', 1)[1])}
+
+
+def sd_read(url):
+    response, data = http_read(url, max_bytes=HLS_MAX_BYTES + 1)
+    if len(data) > HLS_MAX_BYTES or not data.lstrip().startswith(b'#EXTM3U'):
+        raise ValueError('Not a complete HLS playlist')
+    return response.geturl(), data.decode('utf-8-sig', errors='replace').splitlines()
+
+
+def sd_variants(url):
+    base, lines = sd_read(url)
+    external_audio = set()
+    for line in lines:
+        if line.startswith('#EXT-X-MEDIA:'):
+            a = sd_attributes(line)
+            if a.get('TYPE') == 'AUDIO' and a.get('URI'):
+                external_audio.add(a.get('GROUP-ID'))
+    result = []
+    for i, line in enumerate(lines[:-1]):
+        if not line.startswith('#EXT-X-STREAM-INF:'):
+            continue
+        a = sd_attributes(line)
+        resolution = re.fullmatch(r'(\d+)x(\d+)', a.get('RESOLUTION', ''))
+        if not resolution or a.get('AUDIO') in external_audio:
+            continue
+        height = int(resolution.group(2))
+        bandwidth = int(a.get('BANDWIDTH', '0'))
+        uri = lines[i+1].strip()
+        if not (0 < height <= SD_MAX_HEIGHT and bandwidth > 0 and uri and not uri.startswith('#')):
+            continue
+        child = urljoin(base, uri)
+        if urlparse(child).scheme not in ('http', 'https') or excluded({'url': child}):
+            continue
+        result.append((bandwidth, height, child))
+    return sorted(result)
+
+
+def sd_check_media(url):
+    base, lines = sd_read(url)
+    if any(line.startswith(('#EXT-X-STREAM-INF:', '#EXT-X-KEY:')) and not line.startswith('#EXT-X-KEY:METHOD=NONE') for line in lines):
+        return False
+    for i, line in enumerate(lines[:-1]):
+        if line.startswith('#EXTINF:'):
+            for uri in lines[i+1:]:
+                uri = uri.strip()
+                if uri and not uri.startswith('#'):
+                    segment = urljoin(base, uri)
+                    if urlparse(segment).scheme not in ('http', 'https'):
+                        return False
+                    _, data = http_read(segment, max_bytes=4096)
+                    return bool(data)
+    return False
+
+
+def sd_candidates(entry, pool):
+    channel_id = normalize_tvg_id(entry.get('tvg_id', ''))
+    # Match exact normalized IDs; use exact names only when IDs are missing.
+    names = {normalize(entry.get(k, '')) for k in ('name', 'tvg_name', 'display_name')} - {''}
+    candidates = [entry]
+    for other in pool:
+        oid = normalize_tvg_id(other.get('tvg_id', ''))
+        onames = {normalize(other.get(k, '')) for k in ('name', 'tvg_name')} - {''}
+        if (channel_id and oid == channel_id) or (not (channel_id and oid) and names & onames):
+            candidates.append(other)
+    unique = {}
+    for candidate in sorted(candidates, key=selection_score):
+        url = candidate.get('url', '')
+        if urlparse(url).scheme in ('http', 'https') and not excluded(candidate) and '|' not in url:
+            unique.setdefault(url, candidate)
+    return list(unique.values())
+
+
+def sd_select(entry, candidates):
+    options = []
+    for candidate in candidates:
+        try:
+            for bandwidth, height, url in sd_variants(candidate['url']):
+                options.append((bandwidth, height, selection_score(candidate), url, candidate))
+        except Exception:
+            continue
+    for bandwidth, height, _, url, candidate in sorted(options, key=lambda x: x[:4]):
+        try:
+            if sd_check_media(url):
+                chosen = dict(entry, url=url)
+                return chosen, height, bandwidth, candidate.get('source', '')
+        except Exception:
+            continue
+    return None
+
+
+def build_sd(entries, pool):
+    print('\n==========================================\nSD STREAM SELECTION (max. 600p)\n==========================================')
+    results = {}
+    with ThreadPoolExecutor(max_workers=SD_WORKERS) as executor:
+        futures = {executor.submit(sd_select, entry, sd_candidates(entry, pool)): i
+                   for i, entry in enumerate(entries)}
+        for future in as_completed(futures):
+            i = futures[future]
+            result = future.result()
+            results[i] = result
+            name = entries[i].get('name', '')
+            if result:
+                _, height, bandwidth, source = result
+                print(f'  SD OK: {name} -> {height}p / {bandwidth / 1000:.0f} kbit/s [{source}]')
+            else:
+                print(f'  SD SKIP: {name} -> no verified compatible HLS variant')
+    output = ['#EXTM3U x-tvg-url="https://epgshare01.online"', '# GER TV - Low bandwidth (max. 600p)']
+    category = None
+    count = 0
+    for i in range(len(entries)):
+        if not results.get(i):
+            continue
+        entry, height, bandwidth, source = results[i]
+        if entry.get('category', '') != category:
+            category = entry.get('category', '')
+            output.append(f'\n# ===== {category} =====\n')
+        output.extend([f'# SD: {height}p / {bandwidth / 1000:.0f} kbit/s', clean_info(entry, category), entry['url']])
+        count += 1
+    print(f'SD: {count} / {len(entries)} channels')
+    if not count:
+        print('SD: no verified streams; existing SD file left untouched')
+        return False
+    with open(TEMP_OUTPUT_SD, 'w', encoding='utf-8') as file:
+        file.write('\n'.join(output) + '\n')
+    if os.path.exists(OUTPUT_SD):
+        shutil.copy2(OUTPUT_SD, BACKUP_OUTPUT_SD)
+    os.replace(TEMP_OUTPUT_SD, OUTPUT_SD)
+    if os.environ.get('GITHUB_ACTIONS', '').lower() == 'true':
+        subprocess.run(['git', 'add', '--', OUTPUT_SD], cwd=SCRIPT_DIR, check=True)
+    print(f'SD: {OUTPUT_SD} ({os.path.getsize(OUTPUT_SD)} bytes)')
+    return True
+
+
 def main():
     print()
     print("==========================================")
@@ -1498,6 +1644,10 @@ def main():
     content_win, content_ios = build_m3u(entries)
     safe_write(content_win, content_ios)
     stage_ios_in_github_actions()
+
+    # SD selection also sees candidates rejected by the normal health check.
+    sd_pool = filtered + all_fallback_candidates
+    build_sd(entries, sd_pool)
 
     # Übersicht
     print()
