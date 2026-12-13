@@ -260,6 +260,8 @@ https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8|User-Agent=Mozilla/5.0 (iPhone
 https://jmp2.uk/plu-60afbad343e3840007164348.m3u8|User-Agent=Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15
 #EXTINF:-1 tvg-id="ciratv.de" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="10 Weitere deutsche Sender",Cira TV (1080p)
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
+#EXTINF:-1 tvg-name="CNN International" tvg-id="cnninternationaleurope.us" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/cnninternational.png" group-title="10 Weitere deutsche Sender",CNN International
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="comedycentral.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="10 Weitere deutsche Sender",Comedy Central (Germany)
 https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
 #EXTINF:-1 tvg-id="curiositychannel.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Curiosity_Channel_Logo_2023.svg/960px-Curiosity_Channel_Logo_2023.svg.png" group-title="10 Weitere deutsche Sender",Curiosity Channel (720p)
@@ -530,6 +532,8 @@ https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
 
 # ===== 10 Weitere deutsche Sender =====
 
+#EXTINF:-1 tvg-id="nordtv24.de" tvg-logo="https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg" group-title="10 Weitere deutsche Sender",NordTV24 (1080p)
+https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
 #EXTINF:-1 tvg-id="nrwision.de" tvg-logo="https://i.imgur.com/RkF2Kmx.png" group-title="10 Weitere deutsche Sender",NRWision (1080p)
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="oe24 TV" tvg-id="oe24tv.at" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/oe24tv.png" group-title="10 Weitere deutsche Sender",oe24 TV
@@ -841,11 +845,6 @@ https://srde.akamaized.net/hls/live/2031842/visualradio-unserding/index.m3u8
 
 #EXTINF:-1 tvg-id="volksmusiktv.de" tvg-logo="https://i.imgur.com/EsWuCJ3.png" group-title="07 Religion",Volksmusik TV (1080p)
 https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
-
-# ===== 10 Weitere deutsche Sender =====
-
-#EXTINF:-1 tvg-name="W24 TV" tvg-id="w24.at" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/w24.png" group-title="10 Weitere deutsche Sender",W24 TV
-https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8
 
 # ===== 03 Dritte Programme =====
 
