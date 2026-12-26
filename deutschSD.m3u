@@ -7,17 +7,20 @@
 #EXTINF:-1 tvg-name="Das Erste HD" tvg-id="daserste.de" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Das_Erste_HD_Logo.svg/330px-Das_Erste_HD_Logo.svg.png" group-title="00 Priorität",Das Erste HD
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 # SD: 360p / 692 kbit/s
-#EXTINF:-1 tvg-id="zdf.de" tvg-logo="https://i.imgur.com/rtLb6m9.png" group-title="00 Priorität",ZDF HD (540p)
+#EXTINF:-1 tvg-name="ZDF HD" tvg-id="zdf.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfhd.png" group-title="00 Priorität",ZDF HD
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8?bitrate=692000&audioId=1&videoId=16
 # SD: 360p / 692 kbit/s
-#EXTINF:-1 tvg-id="zdfinfo.de" tvg-logo="https://i.imgur.com/vtq1IWp.png" group-title="00 Priorität",ZDFinfo (720p)
+#EXTINF:-1 tvg-name="ZDFinfo HD" tvg-id="zdfinfo.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfinfohd.png" group-title="00 Priorität",ZDFinfo HD
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8?bitrate=692000&audioId=1&videoId=16
 # SD: 360p / 692 kbit/s
-#EXTINF:-1 tvg-id="zdfneo.de" tvg-logo="https://i.imgur.com/1JIIGgL.png" group-title="00 Priorität",ZDFneo (1080p)
+#EXTINF:-1 tvg-name="ZDFneo HD" tvg-id="zdfneo.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfneohd.png" group-title="00 Priorität",ZDFneo HD
 https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8?bitrate=692000&audioId=1&videoId=16
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
-#EXTINF:-1 tvg-id="3sat.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" group-title="00 Priorität",3sat
-https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="one HD" tvg-id="one.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/onehd.png" group-title="00 Priorität",one HD
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="3sat" tvg-id="3sat.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/3sat.png" group-title="00 Priorität",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="kabeleins.de" tvg-logo="https://i.imgur.com/6pulSHZ.png" group-title="00 Priorität",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
@@ -37,26 +40,20 @@ https://wer.hopslan.com/3/index.m3u8
 #EXTINF:-1 tvg-id="nitro.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="00 Priorität",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
-#EXTINF:-1 tvg-id="voxup.de" tvg-logo="https://i.imgur.com/tUTspbW.png" group-title="00 Priorität",Voxup (576p)
-https://wer.hopslan.com/5/index.m3u8
-# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="prosiebenmaxx.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png" group-title="00 Priorität",ProSieben Maxx (576p)
 https://wer.hopslan.com/pro7maxxX/index.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="kabeleinsdoku.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png" group-title="00 Priorität",kabel eins Doku (720p)
 https://wer.hopslan.com/dokuX/index.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
-#EXTINF:-1 tvg-id="tele5.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png" group-title="00 Priorität",TELE 5 (576p)
-https://wer.hopslan.com/tele5X/index.m3u8
-# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="sixx.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" group-title="00 Priorität",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
-# SD: 576p / 1610 kbit/s
-#EXTINF:-1 tvg-id="sat1gold.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="00 Priorität",SAT.1 Gold HD (576p)
-https://s5.hopslan.com/SAT1GOLD0/tracks-v1a1/mono.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-id="sat1gold.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="00 Priorität",SAT.1 Gold HD (576p)
+https://s5.hopslan.com/SAT1GOLD0/index.m3u8
+# SD: 180p / 167 kbit/s
 #EXTINF:-1 tvg-id="ardalpha.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" group-title="00 Priorität",ARD-alpha (720p)
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+https://brvod-rwrtr.akamaized.net/i/,/tafeln/br-fernsehen/br-fernsehen-tafel_,0,A,B,E,C,X,.mp4.csmil/index-f1-v1-a1.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="phoenix.de" tvg-logo="https://i.imgur.com/T1532t9.png" group-title="00 Priorität",phoenix (720p) [Geo-blocked]
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
@@ -84,9 +81,9 @@ https://5857499ee635b.streamlock.net/radiowesertv-live/_definst_/mp4:livestreamT
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="radiobremenfernsehen.de" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="00 Priorität",Radio Bremen Fernsehen (1080p) [Geo-blocked]
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
-# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+# SD: 270p / 1311 kbit/s
 #EXTINF:-1 tvg-id="wdrfernsehen.de@koln" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="00 Priorität",WDR Fernsehen (720p)
-https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_828.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="swrfernsehenrheinlandpfalz.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" group-title="00 Priorität",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
 https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
@@ -114,9 +111,12 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-s
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="n24doku.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/N24Doku.svg/960px-N24Doku.svg.png" group-title="00 Priorität",N24 Doku
 https://jmp2.uk/plu-60080e8a4bf36000076a81b1.m3u8
-# SD: 360p / 708 kbit/s
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="WELT" tvg-id="welt.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/welt.png" group-title="00 Priorität",WELT
+https://welt.personalstream.tv/v1/master.m3u8
+# SD: 540p / 1602 kbit/s
 #EXTINF:-1 tvg-id="rtde.de" tvg-logo="https://i.imgur.com/v1PIbB2.png" group-title="00 Priorität",RT DE (1080p) [Not 24/7]
-https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_800Kb.m3u8
+https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_1600Kb.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="dokusat.de" tvg-logo="https://i.imgur.com/GadfTwF.png" group-title="00 Priorität",Dokusat (1080p)
 https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
@@ -131,7 +131,7 @@ https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/ppbbrj4k/180/chunklist.m3
 https://streamcdnf34-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b372000.m3u8
 # SD: 216p / 200 kbit/s
 #EXTINF:-1 tvg-id="terramaterwild.de@german" tvg-logo="https://i.imgur.com/EbMK3Ph.png" group-title="00 Priorität",Terra Mater WILD (1080p)
-https://53ff3982.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/f1909337-83a6-4bb2-b9df-bef005c144dd/0.m3u8
+https://53ff3982.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/31d925e5-3dd6-4490-a607-6d240cc2cc95/0.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="weltderwundertv.de" tvg-logo="https://i.imgur.com/DLXssJe.png" group-title="00 Priorität",Welt der Wunder TV (576p)
 https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
@@ -152,7 +152,7 @@ https://streamtv.mediasector.es/hls/activatv/index.m3u8
 https://adriaapp.b-cdn.net/1080p/index.m3u8
 # SD: 216p / 524 kbit/s
 #EXTINF:-1 tvg-id="adventureearth.de" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="10 Weitere deutsche Sender",Adventure Earth (1080p)
-https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/d981b3c4-3054-4dae-8ed2-58240f63f279/1.m3u8
+https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/8e54f5cb-9afe-46a7-8edf-33b80a80e932/1.m3u8
 # SD: 240p / 429 kbit/s
 #EXTINF:-1 tvg-name="Al Jazeera Arabic" tvg-id="aljazeeraarabe.nws" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/aljazeera.png" group-title="10 Weitere deutsche Sender",Al Jazeera Arabic
 https://live-hls-web-aja.getaj.net/AJA/06.m3u8
@@ -177,6 +177,9 @@ https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="anixeplus.de" tvg-logo="https://i.imgur.com/hvGJ2oa.png" group-title="10 Weitere deutsche Sender",Anixe + (360p)
 https://ma.anixa.tv/clips/stream/anixesd/index.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="ANIXE HD" tvg-id="anixe.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/anixehd.png" group-title="10 Weitere deutsche Sender",ANIXE HD
+https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="anixehdserie.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Anixe_HD.svg/960px-Anixe_HD.svg.png" group-title="10 Weitere deutsche Sender",Anixe HD Serie (360p)
 https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
@@ -203,13 +206,13 @@ https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/chu
 
 # SD: 216p / 524 kbit/s
 #EXTINF:-1 tvg-id="autentichistory.de" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="05 Dokumentation & Wissen",Autentic History (1080p)
-https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/c4eb761a-88b1-48fe-85c0-74c90864cb48/1.m3u8
+https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/a150bc1a-7120-478c-8af4-1911050237d2/1.m3u8
 
 # ===== 10 Weitere deutsche Sender =====
 
 # SD: 216p / 524 kbit/s
 #EXTINF:-1 tvg-id="autentictravel.de" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="10 Weitere deutsche Sender",Autentic Travel (1080p)
-https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/801e3d88-fbf0-46a2-9f6f-7f230e05e797/1.m3u8
+https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/753e997d-9f86-4716-a0dd-33130d060f40/1.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="awkward.de@dach" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="10 Weitere deutsche Sender",Awkward (Germany)
 https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
@@ -230,7 +233,7 @@ https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
 https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
 # SD: 270p / 450 kbit/s
 #EXTINF:-1 tvg-name="BFMTV" tvg-id="bfmtv.fr" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/bfmtv.png" group-title="10 Weitere deutsche Sender",BFMTV
-https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/m7/media.m3u8?bpkio_serviceid=7de32147a4f1055b7ea82c2886420955&bpkio_sessionid=10f0d246e178-3257f240-2905-4bae-bb1d-9734a87e3eb9&category=all&mm_sp
+https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/m7/media.m3u8?bpkio_serviceid=7de32147a4f1055b7ea82c2886420955&bpkio_sessionid=10e0a173a178-98ae193a-e66a-4ae0-8c17-4d7b080f159d&category=all&mm_sp
 
 # ===== 07 Religion =====
 
@@ -246,6 +249,9 @@ https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="bigbrotherclassic.de@dach" tvg-logo="https://images.pluto.tv/channels/663e09e4b18d700008e48dcf/colorLogoPNG.png" group-title="10 Weitere deutsche Sender",BIG BROTHER CLASSIC
 https://jmp2.uk/plu-663e09e4b18d700008e48dcf.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="Bild" tvg-id="bild.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/BildTV.png" group-title="10 Weitere deutsche Sender",Bild
+https://bild.personalstream.tv/v1/master.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="blkregionaltv.de" tvg-logo="https://i.imgur.com/JLgnPG1.png" group-title="10 Weitere deutsche Sender",BLK Regional TV (1080p)
 https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:BLKonline_high/playlist.m3u8
@@ -274,6 +280,12 @@ https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
 # ===== 10 Weitere deutsche Sender =====
 
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="BR Nord" tvg-country="DE" tvg-id="brfernsehennord.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_BR_Fernsehen_2021.svg/500px-Logo_BR_Fernsehen_2021.svg.png" group-title="10 Weitere deutsche Sender",BR Nord Ⓖ
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="BR Süd" tvg-country="DE" tvg-id="brfernsehensud.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_BR_Fernsehen_2021.svg/500px-Logo_BR_Fernsehen_2021.svg.png" group-title="10 Weitere deutsche Sender",BR Süd Ⓖ
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="btltv.nl" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="10 Weitere deutsche Sender",BTL TV (Netherlands) (1080p)
 https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
@@ -288,6 +300,9 @@ https://jmp2.uk/plu-60afbad343e3840007164348.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="ciratv.de" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="10 Weitere deutsche Sender",Cira TV (1080p)
 https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="CNN International" tvg-id="cnninternationaleurope.us" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/cnninternational.png" group-title="10 Weitere deutsche Sender",CNN International
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="comedycentral.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="10 Weitere deutsche Sender",Comedy Central (Germany)
 https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
@@ -311,12 +326,15 @@ https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 # SD: 360p / 628 kbit/s
 #EXTINF:-1 tvg-id="deluxelounge.de" tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="10 Weitere deutsche Sender",Deluxe Lounge (720p)
-https://3b2e4bb903c844b19644082fd2c9c096.mediatailor.eu-central-1.amazonaws.com/v1/manifest/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/pegasus-prod/8b5f85c0-839a-4cd9-8b2f-d3c8039bfd38/2.m3u8
+https://3b2e4bb903c844b19644082fd2c9c096.mediatailor.eu-central-1.amazonaws.com/v1/manifest/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/pegasus-prod/01983309-6277-42fe-b468-13e506ae7c8a/2.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="deluxemusic.de" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="10 Weitere deutsche Sender",Deluxe Music (720p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-name="DELUXE MUSIC DANCE" tvg-id="deluxemusicdance.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/deluxemusicdance.png" group-title="10 Weitere deutsche Sender",DELUXE MUSIC DANCE
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="DELUXE MUSIC DANCE BY KONTOR" tvg-country="DE" tvg-id="deluxemusicdancebykontor.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deluxe_Dance_by_Kontor_Logo_2023.svg/500px-Deluxe_Dance_by_Kontor_Logo_2023.svg.png" group-title="10 Weitere deutsche Sender",DELUXE MUSIC DANCE BY KONTOR
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-name="DELUXE MUSIC RAP" tvg-id="deluxemusicrap.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/deluxemusicrap.png" group-title="10 Weitere deutsche Sender",DELUXE MUSIC RAP
@@ -340,6 +358,9 @@ https://dwamdstream104.akamaized.net/hls/live/2015530-b/dwstream104/stream01/str
 #EXTINF:-1 tvg-name="Deutsches Musik Fernsehen" tvg-id="deutschesmusikfernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/deutschesmusikfernsehen.png" group-title="10 Weitere deutsche Sender",Deutsches Musik Fernsehen
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="DF1 HD" tvg-id="df1.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/df1.png" group-title="10 Weitere deutsche Sender",DF1 HD
+https://d287776cjxyfeq.cloudfront.net/out/v1/08823cd7fba74508a5a577fd51dc41f6/index.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="dieneuezeittv.ch" tvg-logo="https://i.imgur.com/K3lvrog.png" group-title="10 Weitere deutsche Sender",Die Neue Zeit TV (576p)
 https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
@@ -352,26 +373,38 @@ https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-id="drakejosh.de@dach" tvg-logo="https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png" group-title="10 Weitere deutsche Sender",Drake & Josh
 https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
 # SD: 270p / 1061 kbit/s
+#EXTINF:-1 tvg-id="dw.de@arabic" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="10 Weitere deutsche Sender",DW Arabic (1080p)
+https://dwamdstream103.akamaized.net/hls/live/2015526-b/dwstream103/stream01/streamPlaylist.m3u8
+# SD: 270p / 1061 kbit/s
+#EXTINF:-1 tvg-id="dw.de@english" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="10 Weitere deutsche Sender",DW English (1080p)
+https://dwamdstream102.akamaized.net/hls/live/2015525-b/dwstream102/stream01/streamPlaylist.m3u8
+# SD: 270p / 1061 kbit/s
+#EXTINF:-1 tvg-id="dw.de@espanol" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="10 Weitere deutsche Sender",DW Espanol (1080p)
+https://dwamdstream104.akamaized.net/hls/live/2015530-b/dwstream104/stream01/streamPlaylist.m3u8
+# SD: 270p / 1061 kbit/s
 #EXTINF:-1 tvg-id="dw.de@russian" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="10 Weitere deutsche Sender",DW Russian (1080p)
 https://dwamdstream110.akamaized.net/hls/live/2017971-b/dwstream110/stream01/streamPlaylist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="echtjetzttv.de" tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png" group-title="10 Weitere deutsche Sender",EchtJetzt TV (720p)
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8
-# SD: 576p / 1202 kbit/s
+# SD: 576p / 1209 kbit/s
 #EXTINF:-1 tvg-id="erztvstollberg.de" tvg-logo="https://i.imgur.com/6FHl9B1.png" group-title="10 Weitere deutsche Sender",Erz-TV Stollberg (576p)
-https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/chunklist_w2095721162.m3u8
+https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/chunklist_w1889337314.m3u8
 
 # ===== 04 Nachrichten =====
 
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-name="euronews deutsch" tvg-id="euronews.com" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/euronews.png" group-title="04 Nachrichten",euronews deutsch
 https://www.youtube.com/euronewsde/live
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="Euronews Deutsch" tvg-country="DE" tvg-id="euronewsgerman.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Euronews_2022.svg/500px-Euronews_2022.svg.png" group-title="04 Nachrichten",Euronews Deutsch Ⓨ
+https://www.youtube.com/euronewsde/live
 
 # ===== 10 Weitere deutsche Sender =====
 
 # SD: 360p / 1223 kbit/s
 #EXTINF:-1 tvg-id="fifaplus.uk@german" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="10 Weitere deutsche Sender",FIFA+ German (720p)
-https://4397879b.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/9a2d5b99-1b86-4e28-858c-1f9903f87b1a/0.m3u8
+https://4397879b.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/cc3671f6-5b00-4fa6-a96d-41db0ae62209/0.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="filstalwelle.de" tvg-logo="https://i.imgur.com/19iKLvf.png" group-title="10 Weitere deutsche Sender",Filstalwelle (1080p)
 https://h055.video-stream-hosting.de/filstalwelle-live/_definst_/mp4:livestream/playlist.m3u8
@@ -396,9 +429,12 @@ https://jmp2.uk/plu-6447dea7e94c380008dba94c.m3u8
 # SD: 360p / 922 kbit/s
 #EXTINF:-1 tvg-id="grjngowesternmovies.de" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="10 Weitere deutsche Sender",Grjngo Western Movies (720p)
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/1200.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="h-eins.tv" tvg-id="h-eins.tv" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/h1tv.png" group-title="10 Weitere deutsche Sender",h1
+https://5857499ee635b.streamlock.net/heinstv-live/_definst_/smil:livestream.smil/playlist.m3u8
 # SD: 208p / 425 kbit/s
 #EXTINF:-1 tvg-id="handystar.de" tvg-logo="https://i.imgur.com/oMIygVf.png" group-title="10 Weitere deutsche Sender",Handystar (404p) [Not 24/7]
-https://edge0751-11mx1.flex-cdn.net/14a975800d06e3aaa795217214900ac15a9b2b9fb854989875ab/stream4/streamPlaylist.m3u8
+https://edge0751-11mx1.flex-cdn.net/acae7f1d43034f38865a06a22c786a3828528061ffb5f0c31700/stream4/streamPlaylist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="hopechannelgerman.de" tvg-logo="https://i.imgur.com/I9BbJR0.png" group-title="10 Weitere deutsche Sender",Hope Channel German (1080p)
 https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8
@@ -456,12 +492,12 @@ https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="lausitzwelle.de" tvg-logo="https://i.imgur.com/4kYF4bK.png" group-title="10 Weitere deutsche Sender",Lausitzwelle (1080p)
 https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
-# SD: 576p / 1615 kbit/s
+# SD: 576p / 1576 kbit/s
 #EXTINF:-1 tvg-id="lightchannel.de" tvg-logo="https://i.imgur.com/0OmBlfE.png" group-title="10 Weitere deutsche Sender",Light Channel (Germany) (576p) [Not 24/7]
-http://streamer1.streamhost.org:1935/salive/lctvde/chunklist_w328654773.m3u8
-# SD: 576p / 3341 kbit/s
+http://streamer1.streamhost.org:1935/salive/lctvde/chunklist_w7520448.m3u8
+# SD: 576p / 3238 kbit/s
 #EXTINF:-1 tvg-name="Lilo.TV" tvg-id="lilo.tv" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/lilotv.png" group-title="10 Weitere deutsche Sender",Lilo.TV
-https://lilo.iptv-playoutcenter.de/lilo/lilo-sat1/chunks.m3u8?nimblesessionid=620003786
+https://lilo.iptv-playoutcenter.de/lilo/lilo-sat1/chunks.m3u8?nimblesessionid=620746374
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="lovetheplanet.es@de" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="10 Weitere deutsche Sender",Love The Planet DE (1080p) [Geo-blocked]
 https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8
@@ -495,15 +531,18 @@ https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="mdrfernsehen.de@thuringen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png" group-title="03 Dritte Programme",MDR Fernsehen Thuringen
 https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="MDR Sachsen HD" tvg-id="mdrsachsen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png" group-title="03 Dritte Programme",MDR Sachsen HD
+https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
 
 # ===== 08 Sport =====
 
 # SD: 576p / 1 kbit/s
 #EXTINF:-1 tvg-name="More than Sports TV" tvg-id="morethansports.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/morethansports.png" group-title="08 Sport",More than Sports TV
-https://mts1.iptv-playoutcenter.de/mts/mts-web/mts/mtsw3/chunks.m3u8?nimblesessionid=620003793
+https://mts1.iptv-playoutcenter.de/mts/mts-web/mts/mtsw3/chunks.m3u8?nimblesessionid=620746384
 # SD: 576p / 1 kbit/s
 #EXTINF:-1 tvg-id="morethansportstv.de" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="08 Sport",More Than Sports TV (1080p)
-https://mts1.iptv-playoutcenter.de/mts/mts-web/mts/mtsw3/chunks.m3u8?nimblesessionid=620003794
+https://mts1.iptv-playoutcenter.de/mts/mts-web/mts/mtsw3/chunks.m3u8?nimblesessionid=620746383
 
 # ===== 10 Weitere deutsche Sender =====
 
@@ -550,11 +589,32 @@ https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
 # ===== 02 Regional =====
 
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="NDR Hamburg" tvg-country="DE" tvg-id="ndrfernsehenhamburg.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" group-title="02 Regional",NDR Hamburg Ⓖ
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+
+# ===== 03 Dritte Programme =====
+
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="NDR International" tvg-country="DE" tvg-id="ndrfernseheninternational.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" group-title="03 Dritte Programme",NDR International
+https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="NDR Mecklenburg-Vorpommern" tvg-country="DE" tvg-id="ndrfernsehenmecklenburgvorpommern.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" group-title="03 Dritte Programme",NDR Mecklenburg-Vorpommern Ⓖ
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+
+# ===== 02 Regional =====
+
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="NDR Niedersachsen" tvg-country="DE" tvg-id="ndrfernsehenniedersachsen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" group-title="02 Regional",NDR Niedersachsen Ⓖ
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-name="NDR Niedersachsen HD" tvg-id="ndrfernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ndrhd.png" group-title="02 Regional",NDR Niedersachsen HD
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
 
 # ===== 03 Dritte Programme =====
 
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="NDR Schleswig-Holstein" tvg-country="DE" tvg-id="ndrfernsehenschleswigholstein.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png" group-title="03 Dritte Programme",NDR Schleswig-Holstein Ⓖ
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-name="NDR Schleswig-Holstein HD" tvg-id="ndr.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ndrhd.png" group-title="03 Dritte Programme",NDR Schleswig-Holstein HD
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
@@ -575,7 +635,7 @@ https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 
 # SD: 240p / 481 kbit/s
 #EXTINF:-1 tvg-id="niederbayerntv.de" tvg-logo="https://i.imgur.com/9uaMgTk.png" group-title="04 Nachrichten",Niederbayern TV (720p)
-https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/chunklist_w1405171700_b446000.m3u8
+https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/chunklist_w196415606_b446000.m3u8
 # SD: 240p / 481 kbit/s
 #EXTINF:-1 tvg-id="niederbayerntvdeggendorfstraubing.de" tvg-logo="https://i.imgur.com/mAaIh3C.png" group-title="04 Nachrichten",Niederbayern TV Deggendorf & Straubing (1080p)
 https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/chunklist_b446000.m3u8
@@ -599,7 +659,7 @@ https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
 https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
 # SD: 160p / 284 kbit/s
 #EXTINF:-1 tvg-id="nrwision.de" tvg-logo="https://i.imgur.com/RkF2Kmx.png" group-title="10 Weitere deutsche Sender",NRWision (1080p)
-https://fms.nrwision.de/live/ngrp:livestreamHD.stream/chunklist_w684253955_b264000.m3u8
+https://fms.nrwision.de/live/ngrp:livestreamHD.stream/chunklist_w1802833579_b264000.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-name="oe24 TV" tvg-id="oe24tv.at" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/oe24tv.png" group-title="10 Weitere deutsche Sender",oe24 TV
 https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
@@ -694,8 +754,8 @@ https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk3/_definst_/live/video/hk3_d
 #EXTINF:-1 tvg-name="pearl.tv" tvg-id="pearl.tv.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/pearltv.png" group-title="10 Weitere deutsche Sender",pearl.tv
 https://www.youtube.com/embed/Ou6XkR1tGE4
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
-#EXTINF:-1 tvg-name="Peer TV Südtirol" tvg-id="peer.tv" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/peer-tv-suedtirol.png" group-title="10 Weitere deutsche Sender",Peer TV Südtirol
-https://iptv.peer.biz/live/peertv.m3u8
+#EXTINF:-1 tvg-name="Peer TV Alto Adige" tvg-id="peer.tv" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/peer-tv-alto-adige.png" group-title="10 Weitere deutsche Sender",Peer TV Alto Adige
+https://iptv.peer.biz/live/peertv-it.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="plutotvadultanimation.de@dach" tvg-logo="https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png" group-title="10 Weitere deutsche Sender",Pluto TV Adult Animation
 https://jmp2.uk/plu-67f68bd2135aeda9ddf0ef54.m3u8
@@ -780,12 +840,27 @@ https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="radio21tv.de" tvg-logo="https://i.imgur.com/u8OhwI1.png" group-title="10 Weitere deutsche Sender",Radio 21 TV (720p)
 https://live.creacast.com/radio21/smil:radio21.smil/playlist.m3u8
+
+# ===== 02 Regional =====
+
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="Radio Bremen TV HD" tvg-id="radiobremen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rbtv.png" group-title="02 Regional",Radio Bremen TV HD
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+
+# ===== 10 Weitere deutsche Sender =====
+
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="ran1.de" tvg-logo="https://i.imgur.com/zRg2BEa.png" group-title="10 Weitere deutsche Sender",RAN1 (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ran1_high/playlist.m3u8
 
 # ===== 03 Dritte Programme =====
 
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="rbb Berlin HD" tvg-id="rbbberlin.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rbbhd.png" group-title="03 Dritte Programme",rbb Berlin HD
+https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
+# SD: 270p / 1311 kbit/s
+#EXTINF:-1 tvg-name="rbb Event 1" tvg-id="rbbevent1.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rbb.png" group-title="03 Dritte Programme",rbb Event 1
+https://rbbevent01-hls.akamaized.net/hls/live/685984-b/rbbevent01/master_700.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="rbbfernsehen.de@berlin" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png" group-title="03 Dritte Programme",rbb Fernsehen Berlin (1080p) [Geo-blocked]
 https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8
@@ -800,13 +875,16 @@ https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/maste
 http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8
 # SD: 216p / 449 kbit/s
 #EXTINF:-1 tvg-id="redbulltv.at@de" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="10 Weitere deutsche Sender",Red Bull TV DE (1080p)
-https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/892a44cc-9294-48c7-8121-51020469b69e/4.m3u8
+https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/0ccf51e0-bd01-4786-a9c0-80810ae63d0e/4.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="regiotvbodensee.de" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="10 Weitere deutsche Sender",Regio TV Bodensee (1080p)
 https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="regiotvstuttgart.de" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="10 Weitere deutsche Sender",Regio TV Stuttgart (1080p)
 https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="Rennsteig.tv" tvg-id="rennsteig.tv" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rennsteigtv.png" group-title="10 Weitere deutsche Sender",Rennsteig.tv
+http://wowza.telvi.de/rennsteigtv/stream_720p/playlist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="rfh.de" tvg-logo="https://i.imgur.com/8DZa7in.png" group-title="10 Weitere deutsche Sender",RFH (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/RFH_high/playlist.m3u8
@@ -854,7 +932,7 @@ https://58de7a369a9c4.streamlock.net/salvetv/ngrp:stream_720p_web/playlist.m3u8
 https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=
 # SD: 160p / 105 kbit/s
 #EXTINF:-1 tvg-id="senderneujerusalem.de" group-title="10 Weitere deutsche Sender",Sender Neu Jerusalem (576p)
-https://bild-und-ton.stream/snj-de/snj-de.smil/chunklist_w856173329_b105000_slde.m3u8
+https://bild-und-ton.stream/snj-de/snj-de.smil/chunklist_w687989757_b105000_slde.m3u8
 # SD: 216p / 437 kbit/s
 #EXTINF:-1 tvg-name="ServusTV HD (AT)" tvg-id="servustv.at" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/servustvhd.png" group-title="10 Weitere deutsche Sender",ServusTV HD (AT)
 https://freqsyndlin.servustv.com/771_playlist_5.m3u8
@@ -872,7 +950,7 @@ https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master_36
 
 # SD: 208p / 521 kbit/s
 #EXTINF:-1 tvg-id="sonnenklartv.de" tvg-logo="https://i.imgur.com/g4QeXwF.png" group-title="10 Weitere deutsche Sender",Sonnenklar TV (1080p)
-http://edge0751-05mx1.flex-cdn.net/14a97580d4e116ce27a80ff5b7ac9425036bf4baa1bd8074cfd0/stream6/streamPlaylist.m3u8
+http://edge0751-05mx1.flex-cdn.net/acae7f1dbdfe7d285742c557cc3df56c0c471ca8b91baa45ae8e/stream6/streamPlaylist.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="sonusfm.de" tvg-logo="https://i.imgur.com/h29rUcG.png" group-title="10 Weitere deutsche Sender",Sonus FM (1080p) [Not 24/7]
 http://www.sonus.fm:1935/public/stream_source/playlist.m3u8
@@ -912,12 +990,18 @@ https://jmp2.uk/plu-69776b58036e883f39e5ab8a.m3u8
 # SD: 360p / 922 kbit/s
 #EXTINF:-1 tvg-id="strongman.us@germany" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="10 Weitere deutsche Sender",Strongman (720p)
 https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/1200.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="Südthüringer Regionalfernsehen" tvg-id="srf-online.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/suedthueringer_regionalfernsehen.png" group-title="10 Weitere deutsche Sender",Südthüringer Regionalfernsehen
+https://wowza.telvi.de/srf/stream_720p/playlist.m3u8
 
 # ===== 03 Dritte Programme =====
 
 # SD: 270p / 1311 kbit/s
 #EXTINF:-1 tvg-id="swr3visualradio.de" tvg-logo="https://i.imgur.com/PxSgxRO.jpg" group-title="03 Dritte Programme",SWR 3 Visual Radio (720p)
 https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master-270p-828.m3u8
+# SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
+#EXTINF:-1 tvg-name="SWR Baden-Württemberg HD " tvg-id="swrfernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/swrhd.png" group-title="03 Dritte Programme",SWR Baden-Württemberg HD
+https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
 # SD: 270p / 715 kbit/s
 #EXTINF:-1 tvg-name="SWR Event 1" tvg-id="swrevent1.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/swr.png" group-title="03 Dritte Programme",SWR Event 1
 https://swrevent01hls.akamaized.net/hls/live/2016766-b/event01/master-270p-578.m3u8
@@ -938,7 +1022,7 @@ https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master-270p-828.m3u8
 
 # SD: 240p / 414 kbit/s
 #EXTINF:-1 tvg-name="Taivas TV7" tvg-id="taivastv7.fi" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/taivastv7.png" group-title="10 Weitere deutsche Sender",Taivas TV7
-https://vod.tv7.fi/tv7-fi/_definst_/smil:tv7-fi.smil/chunklist_w1981352976_b414000_slfi.m3u8
+https://vod.tv7.fi/tv7-fi/_definst_/smil:tv7-fi.smil/chunklist_w1558185597_b414000_slfi.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="takeshiscastle.de@dach" tvg-logo="https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoPNG.png" group-title="10 Weitere deutsche Sender",Takeshi's Castle
 https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
@@ -983,7 +1067,7 @@ https://tvoberfranken.iptv-playoutcenter.de/tvoberfranken/tvoberfranken.stream_1
 https://wl.tvrain.tv/transcode/ngrp:ses_all/chunklist_b1096000.m3u8
 # SD: 360p / 700 kbit/s
 #EXTINF:-1 tvg-id="tv38sudostniedersachen.de" tvg-logo="https://i.imgur.com/ob9JJPU.png" group-title="10 Weitere deutsche Sender",TV38 Sudost-Niedersachen (1080p)
-https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/chunklist_w1478509583_b700000.m3u8?ref=
+https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/chunklist_w621326552_b700000.m3u8?ref=
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="tva.de" tvg-logo="https://i.imgur.com/Gg6d4Jb.png" group-title="10 Weitere deutsche Sender",TVA (Germany) (1080p) [Not 24/7]
 https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8
@@ -1007,10 +1091,13 @@ https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
 
 # SD: 180p / 448 kbit/s
 #EXTINF:-1 tvg-name="W24 TV" tvg-id="w24.at" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/w24.png" group-title="10 Weitere deutsche Sender",W24 TV
-https://ms01.w24.at/W24/smil:liveevent.smil/chunklist_w228257946_b448000_slger.m3u8
+https://ms01.w24.at/W24/smil:liveevent.smil/chunklist_w1169209868_b448000_slger.m3u8
 
 # ===== 03 Dritte Programme =====
 
+# SD: 270p / 1311 kbit/s
+#EXTINF:-1 tvg-name="WDR" tvg-country="DE" tvg-id="wdr.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Wdr_fernsehen_logo_2016.svg/500px-Wdr_fernsehen_logo_2016.svg.png" group-title="03 Dritte Programme",WDR Ⓖ
+https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_828.m3u8
 # SD: 270p / 1311 kbit/s
 #EXTINF:-1 tvg-id="wdr1live.de" tvg-logo="https://i.imgur.com/RbqDMYx.png" group-title="03 Dritte Programme",WDR 1 Live (720p)
 https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_828.m3u8
@@ -1035,9 +1122,9 @@ https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_828.m3
 # SD: 270p / 1311 kbit/s
 #EXTINF:-1 tvg-id="wdrfernsehen.de@dortmund" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="03 Dritte Programme",WDR Fernsehen Dortmund (720p) [Geo-blocked]
 https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_828.m3u8
-# SD: 270p / 1311 kbit/s
+# SD: 360p / 2147 kbit/s
 #EXTINF:-1 tvg-id="wdrfernsehen.de@duisburg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="03 Dritte Programme",WDR Fernsehen Duisburg (720p) [Geo-blocked]
-https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_828.m3u8
+https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_1328.m3u8
 # SD: 270p / 1311 kbit/s
 #EXTINF:-1 tvg-id="wdrfernsehen.de@dusseldorf" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="03 Dritte Programme",WDR Fernsehen Dusseldorf (720p) [Geo-blocked]
 https://wdrfsww247.akamaized.net/hls/live/2009628/wdr_msl4_fs247ww/master_828.m3u8
@@ -1088,7 +1175,7 @@ https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8
 https://live.yoltv.com/hls/stream.m3u8
 # SD: 360p / 1223 kbit/s
 #EXTINF:-1 tvg-id="zeeone.uk@german" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="10 Weitere deutsche Sender",Zee One German (720p)
-https://e4955b54.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/a7eb175b-f0b2-46f2-80e1-633909e50757/0.m3u8
+https://e4955b54.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/81a2c885-f821-45f2-9b4e-25240be60ef8/0.m3u8
 # SD FALLBACK: Originalstream (Aufloesung nicht begrenzt)
 #EXTINF:-1 tvg-id="zweimusictelevision.de" tvg-logo="https://i.imgur.com/RbdpCNf.png" group-title="10 Weitere deutsche Sender",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
